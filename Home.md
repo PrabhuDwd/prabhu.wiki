@@ -2,7 +2,7 @@ Welcome to the prabhu wiki!
 Name:Prabhu Dharwad
 Hobbies/Interests: Riding, Traveling
 
-Name:Vishal Borahave
+Name:Vishal Boragave
 Hobbies/Interests: Playing
 
 Name:Rakshita M kudtarkar
@@ -13,4 +13,8 @@ Hobbies: Listening to music, reading novels
 
 Team information
 |Sl.no|Student name|Adress|
-|_____|____________|______|
+|-----|------------|------|
+|1|prabhu|dharwad|
+|2|Vishal|Boragave|
+|3|Rakshita|kudtarkar|
+|4|Vibha|Hiremath|
